@@ -1,29 +1,36 @@
-![MasterHead](https://img.freepik.com/premium-photo/devopsdevops-banner-concept-3d-render_507676-2522.jpg?w=1060)
-
 <h1 align="center">Hi 👋, I'm Akintola AbdulAzeez Oladele</h1>
-<h3 align="center">A passionate Cloud DevOps Engineer</h3>
-<img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/926537/screenshots/4502902/media/9fc49552a70631c92135e89ec16df1dd.gif">
+<h3 align="center">Senior DevOps / Cloud / SRE Engineer · AWS & Azure · Kubernetes · Observability</h3>
 
-<p align="left"> <a href="https://twitter.com/hayzed_ak" target="blank"><img src="https://img.shields.io/twitter/follow/hayzed_ak?logo=twitter&style=for-the-badge" alt="hayzed_ak" /></a> </p>
-
-- 🔭 I’m currently working on **I'm currently working on 30 real time devops projects.**
-
-- 🌱 I’m currently learning **Golang**
-
-- 💬 Ask me about **cloud and server infrastructure,container ochestration, micro-services, and cloud providers (AWS & Azure)**
-
-- 📫 How to reach me **Akintolaazeez@gmail.com**
-
-- ⚡ Fun fact **I know how to keep conversations.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/hayzed_ak" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="hayzed_ak" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/https://www.linkedin.com/feed/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/feed/" height="30" width="40" /></a>
-<a href="https://instagram.com/hayzed_ak" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="hayzed_ak" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://linkedin.com/in/akintolaabdulazeez" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-akintolaabdulazeez-0A66C2?logo=linkedin&style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://twitter.com/hayzed_ak" target="_blank"><img src="https://img.shields.io/twitter/follow/hayzed_ak?logo=twitter&style=for-the-badge" alt="hayzed_ak" /></a>
+  <img src="https://img.shields.io/badge/AWS-Solutions_Architect_Associate-FF9900?logo=amazonwebservices&style=for-the-badge" alt="AWS SAA" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.vagrantup.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/vagrantup/vagrantup-icon.svg" alt="vagrant" width="40" height="40"/> </a> </p>
+I build cloud platforms that scale and stay up when it matters. Day to day that means Kubernetes on EKS and AKS, Terraform everywhere, CI/CD that teams don't have to think about, and observability that actually helps people find and fix problems.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=hayzedak&" alt="hayzedak" /></p>
+## 🛠️ What I work on
+
+- ☸️ **Kubernetes platforms:** zero-downtime EC2 → EKS migrations, multi-AZ designs, HPA + Cluster Autoscaler tuning, IRSA
+- 🏗️ **Infrastructure as Code:** modular Terraform for AWS and Azure with remote state and Dev / Staging / Prod environments
+- 🚀 **CI/CD:** GitHub Actions, GitLab CI, Azure DevOps, ArgoCD, Octopus Deploy, reusable workflow templates across 20+ repos
+- 📈 **Observability & SRE:** Prometheus, Grafana, Loki, Application Insights, SLO-driven alerting and incident reduction
+- 🔐 **Security & compliance:** SOC2 controls, GuardDuty, AWS Config, CIS hardening, Snyk, SonarQube, JFrog Xray
+- ⚡ **Event-driven AWS:** SNS, SQS, Lambda, DMS with CDC
+
+## 🔭 Currently
+
+- Building **platform-lab**: a GitOps Kubernetes platform (Terraform + ArgoCD + Prometheus/Grafana/Loki/Tempo + Kyverno/Trivy) on EKS and AKS
+- Contributing to cloud-native open source: Prometheus community Helm charts, Grafana, Kubernetes ecosystem tooling
+- 💬 Ask me about Kubernetes, Terraform, CI/CD migrations, observability and cloud cost optimisation
+- 📫 Reach me at **Akintolaazeez@gmail.com**
+
+## 🧰 Stack
+
+<p align="left">
+<img src="https://skillicons.dev/icons?i=aws,azure,kubernetes,docker,terraform,ansible,githubactions,gitlab,jenkins,prometheus,grafana,linux,bash,python,nginx,postgres,mysql" alt="stack" />
+</p>
+
+## 📊 GitHub stats
+
+<p><img src="https://github-readme-streak-stats.herokuapp.com/?user=hayzedak" alt="streak" /></p>
